@@ -1,0 +1,261 @@
+:root {
+  /* Primary Colors */
+  --primary-900: #1C4AA5;
+  --primary-700: #2879D6;
+  --primary-600: #2D8BE9;
+  --primary-500: #0099FF;
+  --primary-400: #4AA7F9;
+  --primary-100: #BBDFFF;
+  --primary-50:  #E3F2FF;
+
+  /* Dark & Neutral Colors */
+  --dark-900: #000211;
+  --dark-800: #111B26;
+  --dark-700: #1F2B39;
+  --dark-600: #2C3C4D;
+  --dark-500: #37485B;
+  --dark-400: #526071;
+  --dark-300: #6D7988;
+  --dark-200: #959EA9;
+  --dark-100: #BEC5CC;
+  --dark-50:  #E5E7EB;
+
+  /* Success & Alert */
+  --success-500: #00BC65;
+  --success-300: #15D293;
+
+  /* Override Warna Primary Bawaan Bootstrap */
+  --bs-primary: #0099FF;
+  --bs-primary-rgb: 0, 153, 255;
+  --bs-link-color: #0099FF;
+  --bs-link-hover-color: #2879D6;
+}
+
+html, body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overscroll-behavior-y: none;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--dark-700);
+  background-color: #ffffff;
+}
+
+main {
+  flex: 1;
+}
+
+/* Skala Tipografi Sesuai Design System */
+h1, .h1 {
+  color: var(--dark-800);
+  font-weight: 700;
+  line-height: 1.25;
+}
+h2, .h2 {
+  font-weight: 700;
+  line-height: 1.25;
+}
+h4, .h4 {
+  color: var(--dark-800);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+}
+h5, .h5 {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+/* Override Tombol & Teks Primary */
+.text-primary {
+  color: var(--primary-500) !important;
+}
+.btn-primary {
+  background-color: var(--primary-500);
+  border-color: var(--primary-500);
+}
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--primary-600);
+  border-color: var(--primary-600);
+}
+.btn-outline-primary {
+  color: var(--primary-500);
+  border-color: var(--primary-500);
+  background-color: var(--primary-50);
+}
+.btn-outline-primary:hover {
+  background-color: var(--primary-500);
+  border-color: var(--primary-500);
+  color: #ffffff;
+}
+
+/* Navbar Default (Putih) */
+#mainNavbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--dark-50);
+  transition: all 0.3s ease;
+}
+#mainNavbar .navbar-brand {
+  color: var(--dark-700);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 26px;
+}
+#mainNavbar .nav-link {
+  color: var(--dark-400);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 22px;
+}
+#mainNavbar .nav-link.active,
+#mainNavbar .nav-link:hover {
+  color: var(--primary-500);
+  font-weight: 600;
+}
+
+.navbar-logo {
+  transition: filter 0.3s ease;
+}
+
+/* Navbar Saat Di-scroll (Primary 500) */
+#mainNavbar.scrolled {
+  background-color: var(--primary-500);
+  border-bottom: none;
+  box-shadow: 0 4px 12px rgba(0, 153, 255, 0.2);
+}
+#mainNavbar.scrolled .navbar-brand,
+#mainNavbar.scrolled .navbar-brand:hover,
+#mainNavbar.scrolled .nav-link {
+  color: #ffffff !important;
+}
+#mainNavbar.scrolled .navbar-logo {
+  filter: brightness(0) invert(1);
+}
+#mainNavbar.scrolled .nav-link.active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* Garis Biru di Kiri Judul Section */
+.section-title {
+  border-left: 4px solid var(--primary-500);
+  padding-left: 12px;
+}
+
+/* Hero Section */
+#heroTitle {
+  font-size: 36px;
+  line-height: 44px;
+  color: var(--dark-800);
+}
+#heroDesc {
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--dark-400);
+}
+.hero-img {
+  height: 360px;
+  object-fit: cover;
+}
+
+/* Card Berita */
+.news-card {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.news-card:hover {
+  transform: translateY(-4px);
+}
+.news-card img {
+  height: 170px;
+  object-fit: cover;
+}
+.news-card h6, .news-card .card-title {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--dark-800);
+}
+
+/* Form Input & Search Sesuai Design System */
+.form-control, .form-select {
+  border-color: var(--dark-50);
+  color: var(--dark-700);
+  font-size: 14px;
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--primary-500);
+  box-shadow: 0 0 0 3px var(--primary-50);
+}
+.form-control::placeholder {
+  color: var(--dark-200);
+}
+
+/* Pagination */
+.pagination .page-link {
+  border: none;
+  color: var(--dark-400);
+  font-size: 14px;
+  border-radius: 6px;
+  margin: 0 2px;
+}
+.pagination .page-item.active .page-link {
+  background-color: var(--primary-500);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Banner Promo Hijau (Success 300 -> Success 500) */
+.promo-banner {
+  background: linear-gradient(135deg, var(--success-300), var(--success-500));
+}
+.promo-img {
+  max-height: 330px;
+  width: auto;
+}
+
+/* Footer Gelap (Dark 600) */
+.footer-dark {
+  background-color: var(--dark-600);
+  width: 100%;
+}
+.footer-links li {
+  margin-bottom: 8px;
+}
+.footer-links a {
+  color: var(--dark-100);
+  font-size: 14px;
+  line-height: 22px;
+  text-decoration: none;
+}
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+/* Input Newsletter Footer */
+.newsletter-box {
+  max-width: 360px;
+}
+.newsletter-box input::placeholder {
+  color: var(--dark-200);
+  font-size: 14px;
+}
+.btn-newsletter {
+  background-color: var(--primary-500);
+  color: #ffffff;
+  width: 40px;
+  height: 38px;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease;
+}
+.btn-newsletter:hover {
+  background-color: var(--primary-600);
+  color: #ffffff;
+}

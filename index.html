@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita Kini - Portal Berita Terkini</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/img/logo-biru.png" alt="Logo" height="32" class="navbar-logo">
+        Berita Kini
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-lg-2" id="categoryNav">
+          <li class="nav-item"><a class="nav-link active" href="#" data-category="terbaru">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-category="nasional">Nasional</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-category="internasional">Internasional</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-category="ekonomi">Ekonomi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-category="olahraga">Olahraga</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-category="teknologi">Teknologi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-category="hiburan">Hiburan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-category="gaya-hidup">Gaya Hidup</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="container" style="margin-top: 100px;">
+
+    <!-- HERO / HEADLINE -->
+    <section id="heroSection" class="mb-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <span class="text-muted small fw-semibold">Headline</span>
+          <h1 class="fw-bold my-2 fs-2" id="heroTitle">Memuat berita utama...</h1>
+          <p class="text-muted small" id="heroDesc">Sedang mengambil data berita terbaru dari server.</p>
+          <p class="text-muted small mb-3"><i class="bi bi-calendar3 me-1"></i> <span id="heroDate">-</span></p>
+          <a href="#" id="heroLink" class="text-primary fw-semibold text-decoration-none">
+            Baca Selengkapnya <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+        <div class="col-lg-7">
+          <img id="heroImg" src="https://placehold.co/800x450?text=Berita+Kini" class="img-fluid rounded-4 w-100 hero-img" alt="Headline">
+        </div>
+      </div>
+    </section>
+
+    <!-- BERITA TERPOPULER -->
+    <section class="mb-5">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h4 class="section-title fw-bold mb-0">Berita Terpopuler</h4>
+      </div>
+      <div class="row g-4" id="popularNews">
+        <!-- Nanti diisi otomatis via jQuery AJAX -->
+      </div>
+    </section>
+
+    <!-- REKOMENDASI UNTUK ANDA -->
+    <section class="mb-5">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+        <h4 class="section-title fw-bold mb-0">Rekomendasi Untuk Anda</h4>
+        <div class="d-flex gap-2">
+          <!-- Pilihan Sumber Berita (Syarat min. 2 sumber) -->
+          <select id="sourceSelect" class="form-select form-select-sm" style="width: auto;">
+            <option value="cnn">CNN Indonesia</option>
+            <option value="antara">Antara News</option>
+            <option value="cnbc">CNBC Indonesia</option>
+          </select>
+          <!-- Search -->
+          <div class="input-group input-group-sm" style="width: 240px;">
+            <input type="text" id="searchInput" class="form-control" placeholder="Cari berita disini...">
+            <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4" id="recommendedNews">
+        <!-- Nanti diisi otomatis via jQuery AJAX -->
+      </div>
+
+      <!-- Pagination -->
+      <div class="d-flex justify-content-between align-items-center mt-4">
+        <small class="text-muted" id="paginationInfo">Menampilkan berita...</small>
+        <nav>
+          <ul class="pagination pagination-sm mb-0" id="paginationControls"></ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- BANNER PROMO -->
+    <section class="mb-5">
+      <div class="promo-banner rounded-4 px-4 px-md-5 py-4 text-white d-flex flex-column flex-md-row align-items-center justify-content-between overflow-hidden">
+        <div class="mb-3 mb-md-0" style="max-width: 440px;">
+          <h2 class="fw-bold display-6 mb-2">Petualangan Edukatif bersama Malang Mbois City Tour!</h2>
+          <p class="mb-0 opacity-90">Petualangan Edukatif bersama Malang Mbois City Tour!</p>
+        </div>
+        <div class="text-center text-md-end">
+          <img src="assets/img/banner-ilustrasi.png" class="img-fluid promo-img" alt="Malang Mbois City Tour">
+        </div>
+      </div>
+      <!-- Indikator 3 Titik di bawah Banner -->
+      <div class="d-flex justify-content-center align-items-center gap-2 mt-3">
+        <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+        <span class="rounded-circle bg-primary" style="width: 8px; height: 8px;"></span>
+        <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-dark text-white py-5 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5 class="fw-bold d-flex align-items-center gap-2 mb-3">
+            <img src="assets/img/logo-putih.png" alt="Logo" height="36">
+            Berita Kini
+          </h5>
+          <p class="small text-secondary">© 2026 Berita Kini. All Rights Reserved.</p>
+          <p class="small fw-semibold mb-2">Ikuti Kami</p>
+          <div class="d-flex gap-2">
+            <a href="#" class="btn btn-sm btn-light rounded-2"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="btn btn-sm btn-light rounded-2"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="btn btn-sm btn-light rounded-2"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-semibold mb-3">Telusuri</h6>
+          <ul class="list-unstyled small footer-links">
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Nasional</a></li>
+            <li><a href="#">Internasional</a></li>
+            <li><a href="#">Ekonomi</a></li>
+            <li><a href="#">Olahraga</a></li>
+            <li><a href="#">Teknologi</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-semibold mb-3">Bantuan</h6>
+          <ul class="list-unstyled small footer-links">
+            <li><a href="#">Kontak Kami</a></li>
+            <li><a href="#">Laporan Pembajakan</a></li>
+            <li><a href="#">Kebijakan</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="fw-semibold mb-3">Berlangganan Berita Terbaru</h6>
+          <form class="newsletter-box bg-white p-1 rounded-3 d-flex align-items-center">
+            <input type="email" class="form-control border-0 shadow-none" placeholder="Masukan email">
+            <button class="btn btn-newsletter rounded-2 d-flex align-items-center justify-content-center" type="submit">
+              <i class="bi bi-send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery & Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
