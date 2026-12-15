@@ -2,7 +2,7 @@
 
 Aplikasi web portal berita statis dan responsif yang dibangun sebagai bagian dari *Frontend Technical Task* untuk **SEAL Internship Batch 1 2027**. Desain antarmuka diimplementasikan berdasarkan *mockup* dan *design system* Figma dengan integrasi data berita secara *real-time*.
 
-🔗 **Live Demo:** `<LINK_DEPLOY_KAMU>`
+🔗 **Live Demo:** https://amostialiansyah.github.io/portal-berita-kini/
 
 ---
 
